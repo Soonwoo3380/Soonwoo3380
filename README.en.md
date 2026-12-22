@@ -27,8 +27,8 @@ Graph Neural Networks · Natural Language Processing · Machine Learning
 
 | Started | Project | Focus | Visibility |
 |---|---|---|---|
-| 10.2026 | Byeolbureum | Stargazing conditions by location and time on an interactive map | Private |
-| 10.2026 | Han Jan (한 잔.) | Sake bottles and tasting notes in a 3D jazz bar | Private |
+| 10.2026 | In private | In private | In private |
+| 10.2026 | In private | In private | In private |
 
 ## Contest Projects
 
