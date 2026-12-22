@@ -10,7 +10,7 @@
 
 | 연월 | 연구 | 유형 |
 |---|---|---|
-| 2025.06 | [Meta Community](https://github.com/Soonwoo3380/meta-community) | 연구 포스터 |
+| 2025.06 | [Community Detection on Multi-Linked Word Graph](https://github.com/Soonwoo3380/meta-community) | 학술대회 포스터 |
 | 2025.12 | [단어 확률 정보와 임베딩 정보를 결합한 그래프 신경망 기반 토픽 모델](https://github.com/Soonwoo3380/gnn-based-topic-modeling) | 석사학위논문 |
 
 ## ML Competitions

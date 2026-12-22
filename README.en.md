@@ -10,7 +10,7 @@ Graph Neural Networks · Natural Language Processing · Machine Learning
 
 | Date | Research | Type |
 |---|---|---|
-| 06.2025 | [Meta Community](https://github.com/Soonwoo3380/meta-community) | Research poster |
+| 06.2025 | [Community Detection on Multi-Linked Word Graph](https://github.com/Soonwoo3380/meta-community) | Conference poster |
 | 12.2025 | [Graph Neural Topic Modeling with Word Probabilities and Embeddings](https://github.com/Soonwoo3380/gnn-based-topic-modeling) | Master's thesis |
 
 ## ML Competitions
