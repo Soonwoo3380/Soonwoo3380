@@ -1,10 +1,23 @@
-[한국어](./README.md) · [English](./README.en.md)
+<p align="center"><a href="./README.md">한국어</a> · <a href="./README.en.md">English</a></p>
 
-# 김순우 · Soonwoo Kim
+<h1 align="center">안녕하세요 김순우입니다 잘 부탁드립니다 ☺️</h1>
 
-데이터사이언스 석사 · 영어교육과 학사
+<h3 align="center">데이터사이언스 석사 · 영어교육과 학사</h3>
+<h3 align="center">AI/ML · 그래프 표현학습 · 자연어처리</h3>
 
-그래프 신경망 · 자연어 처리 · 머신러닝
+<p align="center">문제를 설명하는 정보가 무엇인지 파악하고, 이를 AI 모델이 효과적으로 활용할 수 있는 데이터 표현 구조로 설계하는 데 관심이 있습니다.</p>
+
+<p align="center">그래프 신경망과 자연어처리, 응용 머신러닝을 중심으로 아이디어를 직접 구현하고 실험을 통해 검증하는 방식으로 문제를 해결해왔습니다.</p>
+
+## Research Interests
+
+<p>
+  <img src="https://img.shields.io/badge/Graph%20Neural%20Networks-383D45?style=flat" alt="Graph Neural Networks">
+  <img src="https://img.shields.io/badge/Natural%20Language%20Processing-383D45?style=flat" alt="Natural Language Processing">
+  <img src="https://img.shields.io/badge/Topic%20Modeling-383D45?style=flat" alt="Topic Modeling">
+  <img src="https://img.shields.io/badge/Applied%20Machine%20Learning-383D45?style=flat" alt="Applied Machine Learning">
+  <img src="https://img.shields.io/badge/Data%20Representation-383D45?style=flat" alt="Data Representation">
+</p>
 
 ## Research
 
@@ -37,3 +50,30 @@
 | 2026.11 | [Pleostar](https://github.com/Soonwoo3380/pleostar) | 별 관측을 위한 차량 이동과 현장 안내 | 현대자동차그룹 차량용 앱 개발 공모전 |
 | 2026.12 | [Starcall](https://github.com/Soonwoo3380/starcall) | 별 관측 장소 탐색과 추천 | 2026 비 마이 에이전트 공모전 |
 | 2026.12 | [NEMO](https://github.com/Soonwoo3380/nemo) | 스크린샷 기반 관심사 추적과 알림 | 2026 LangChain Personal Agent Hackathon |
+
+## Tech Stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" width="30" height="30" alt="python"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pandas/pandas-original.svg" width="30" height="30" alt="pandas"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/scikitlearn/scikitlearn-original.svg" width="30" height="30" alt="scikitlearn"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pytorch/pytorch-original.svg" width="30" height="30" alt="pytorch"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/networkx/networkx-original.svg" width="30" height="30" alt="networkx"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/swift/swift-original.svg" width="30" height="30" alt="swift"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="nodejs">
+</p>
+
+| 분야 | 기술 |
+|---|---|
+| Programming | Python · Jupyter Notebook |
+| Data Analysis | pandas · NumPy |
+| Machine Learning | scikit-learn · LightGBM · XGBoost · CatBoost · Optuna |
+| Deep Learning | PyTorch |
+| Graph Learning | PyTorch Geometric · NetworkX |
+| NLP | BERTopic · LDA · SBERT |
+| App Development | Swift · Kotlin |
+| Web & Server | TypeScript · JavaScript · Node.js |
+
+## Contact
+
+[soonwoo3380@naver.com](mailto:soonwoo3380@naver.com) · [GitHub](https://github.com/Soonwoo3380)

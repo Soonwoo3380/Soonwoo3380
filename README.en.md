@@ -1,10 +1,23 @@
-[한국어](./README.md) · [English](./README.en.md)
+<p align="center"><a href="./README.md">한국어</a> · <a href="./README.en.md">English</a></p>
 
-# Soonwoo Kim · 김순우
+<h1 align="center">Hi, I'm Soonwoo Kim ☺️</h1>
 
-M.S. in Data Science · B.Ed. in English Education
+<h3 align="center">M.S. in Data Science · B.Ed. in English Education</h3>
+<h3 align="center">AI/ML · Graph Representation Learning · Natural Language Processing</h3>
 
-Graph Neural Networks · Natural Language Processing · Machine Learning
+<p align="center">I'm interested in identifying which information helps explain a problem and how to represent it so that AI models can use it effectively.</p>
+
+<p align="center">I build and test ideas through experiments in graph neural networks, natural language processing, and applied machine learning.</p>
+
+## Research Interests
+
+<p>
+  <img src="https://img.shields.io/badge/Graph%20Neural%20Networks-383D45?style=flat" alt="Graph Neural Networks">
+  <img src="https://img.shields.io/badge/Natural%20Language%20Processing-383D45?style=flat" alt="Natural Language Processing">
+  <img src="https://img.shields.io/badge/Topic%20Modeling-383D45?style=flat" alt="Topic Modeling">
+  <img src="https://img.shields.io/badge/Applied%20Machine%20Learning-383D45?style=flat" alt="Applied Machine Learning">
+  <img src="https://img.shields.io/badge/Data%20Representation-383D45?style=flat" alt="Data Representation">
+</p>
 
 ## Research
 
@@ -37,3 +50,30 @@ Graph Neural Networks · Natural Language Processing · Machine Learning
 | 11.2026 | [Pleostar](https://github.com/Soonwoo3380/pleostar) | In-car guidance for stargazing trips | Hyundai Motor Group Vehicle App Development Contest |
 | 12.2026 | [Starcall](https://github.com/Soonwoo3380/starcall) | Stargazing spot recommendations | 2026 Be My Agent |
 | 12.2026 | [NEMO](https://github.com/Soonwoo3380/nemo) | Tracking interests and reminders from screenshots | 2026 LangChain Personal Agent Hackathon |
+
+## Tech Stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" width="30" height="30" alt="python"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pandas/pandas-original.svg" width="30" height="30" alt="pandas"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/scikitlearn/scikitlearn-original.svg" width="30" height="30" alt="scikitlearn"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pytorch/pytorch-original.svg" width="30" height="30" alt="pytorch"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/networkx/networkx-original.svg" width="30" height="30" alt="networkx"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/swift/swift-original.svg" width="30" height="30" alt="swift"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="nodejs">
+</p>
+
+| Category | Technologies |
+|---|---|
+| Programming | Python · Jupyter Notebook |
+| Data Analysis | pandas · NumPy |
+| Machine Learning | scikit-learn · LightGBM · XGBoost · CatBoost · Optuna |
+| Deep Learning | PyTorch |
+| Graph Learning | PyTorch Geometric · NetworkX |
+| NLP | BERTopic · LDA · SBERT |
+| App Development | Swift · Kotlin |
+| Web & Server | TypeScript · JavaScript · Node.js |
+
+## Contact
+
+[soonwoo3380@naver.com](mailto:soonwoo3380@naver.com) · [GitHub](https://github.com/Soonwoo3380)
