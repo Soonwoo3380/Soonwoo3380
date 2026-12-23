@@ -26,16 +26,6 @@
 | 2025.06 | [Community Detection on Multi-Linked Word Graph](https://github.com/Soonwoo3380/meta-community) | 학술대회 포스터 |
 | 2025.12 | [단어 확률 정보와 임베딩 정보를 결합한 그래프 신경망 기반 토픽 모델](https://github.com/Soonwoo3380/gnn-based-topic-modeling) | 석사학위논문 |
 
-## ML Competitions
-
-| 연월 | 대회 | 과제 | 순위 |
-|---|---|---|---:|
-| 2023.08 | LG Aimers 3기 | 온라인 채널 제품 판매량 예측 | 57 / 747 |
-| 2023.09 | 월간 데이콘 쇼츠 | 뉴스 기사 레이블 복구 | 8 / 129 |
-| 2024.08 | LG Aimers 5기 | 제품 이상 여부 판별 | 31 / 740 |
-
-[경진대회 저장소](https://github.com/Soonwoo3380/ml-competitions)
-
 ## Personal Projects
 
 | 연월 | 프로젝트 | 주요 기능 | 공개 여부 |
@@ -51,6 +41,14 @@
 | 2026.11 | [Pleostar](https://github.com/Soonwoo3380/pleostar) | 별 관측을 위한 차량 이동과 현장 안내 | 현대자동차그룹 차량용 앱 개발 공모전 |
 | 2026.12 | [Starcall](https://github.com/Soonwoo3380/starcall) | 별 관측 장소 탐색과 추천 | 2026 비 마이 에이전트 공모전 |
 | 2026.12 | [NEMO](https://github.com/Soonwoo3380/nemo) | 스크린샷 기반 관심사 추적과 알림 | 2026 LangChain Personal Agent Hackathon |
+
+## ML Competitions
+
+| 연월 | 과제 | 대회 | 순위 |
+|---|---|---|---:|
+| 2023.08 | [온라인 채널 제품 판매량 예측](https://github.com/Soonwoo3380/ml-competitions/tree/main/%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%B1%84%EB%84%90%20%EC%A0%9C%ED%92%88%20%ED%8C%90%EB%A7%A4%EB%9F%89%20%EC%98%88%EC%B8%A1) | LG Aimers 3기 | 57 / 747 |
+| 2023.09 | [뉴스 기사 레이블 복구](https://github.com/Soonwoo3380/ml-competitions/tree/main/%EB%89%B4%EC%8A%A4%20%EA%B8%B0%EC%82%AC%20%EB%A0%88%EC%9D%B4%EB%B8%94%20%EB%B3%B5%EA%B5%AC) | 월간 데이콘 쇼츠 | 8 / 129 |
+| 2024.08 | [제품 이상 여부 판별](https://github.com/Soonwoo3380/ml-competitions/tree/main/%EC%A0%9C%ED%92%88%20%EC%9D%B4%EC%83%81%20%EC%97%AC%EB%B6%80%20%ED%8C%90%EB%B3%84) | LG Aimers 5기 | 31 / 740 |
 
 ## Tech Stack
 
