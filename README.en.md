@@ -38,7 +38,7 @@
 
 ## Personal Projects
 
-| Started | Project | Focus | Visibility |
+| Date | Project | Focus | Visibility |
 |---|---|---|---|
 | 10.2026 | In private | In private | In private |
 | 10.2026 | In private | In private | In private |
