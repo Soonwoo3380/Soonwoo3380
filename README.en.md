@@ -42,6 +42,7 @@
 |---|---|---|---|
 | 10.2026 | In private | In private | In private |
 | 10.2026 | In private | In private | In private |
+| 12.2026 | [CodexCloud](https://github.com/Soonwoo3380/codex_cloud) | Monitoring Codex limits and task status in the macOS menu bar | Public |
 
 ## Contest Projects
 

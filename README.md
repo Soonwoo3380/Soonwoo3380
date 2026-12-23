@@ -42,6 +42,7 @@
 |---|---|---|---|
 | 2026.10 ~ | 비공개 | 비공개 | 비공개 |
 | 2026.10 ~ | 비공개 | 비공개 | 비공개 |
+| 2026.12 ~ | [CodexCloud](https://github.com/Soonwoo3380/codex_cloud) | macOS 메뉴 막대에서 Codex 잔여량과 작업 상태 확인 | 공개 |
 
 ## Contest Projects
 
