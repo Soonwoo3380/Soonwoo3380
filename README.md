@@ -38,11 +38,11 @@
 
 ## Personal Projects
 
-| 시작 | 프로젝트 | 주요 기능 | 공개 여부 |
+| 연월 | 프로젝트 | 주요 기능 | 공개 여부 |
 |---|---|---|---|
-| 2026.10 ~ | 비공개 | 비공개 | 비공개 |
-| 2026.10 ~ | 비공개 | 비공개 | 비공개 |
-| 2026.12 ~ | [CodexCloud](https://github.com/Soonwoo3380/codex_cloud) | macOS 메뉴 막대에서 Codex 잔여량과 작업 상태 확인 | 공개 |
+| 2026.10 | 비공개 | 비공개 | 비공개 |
+| 2026.10 | 비공개 | 비공개 | 비공개 |
+| 2026.12 | [CodexCloud](https://github.com/Soonwoo3380/codex_cloud) | macOS 메뉴 막대에서 Codex 잔여량과 작업 상태 확인 | 공개 |
 
 ## Contest Projects
 
