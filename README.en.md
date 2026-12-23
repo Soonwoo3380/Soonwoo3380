@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi, I'm Soonwoo Kim ☺️</h1>
 
-<h3 align="center">M.S. in Data Science · B.Ed. in English Education</h3>
+<h3 align="center">M.S. in Data Science · B.A. in English Education</h3>
 <h3 align="center">AI/ML · Graph Representation Learning · Natural Language Processing</h3>
 
 <p align="center">I'm interested in identifying which information helps explain a problem and how to represent it so that AI models can use it effectively.</p>
